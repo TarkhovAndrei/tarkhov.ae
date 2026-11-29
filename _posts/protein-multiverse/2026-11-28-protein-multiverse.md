@@ -4,7 +4,7 @@ title: "Protein multiverse: empiricism vs rationalism"
 date: 2026-11-28 12:00:00 -0700
 modified: 2026-11-28 12:00:00 -0700
 description: Lab automation's hidden trade-offs, a protein that turned out 10x less pure than it looked, and how a single experimental readout collapses half of the protein multiverse for our AI.
-image: /assets/img/protein-multiverse/cartridge.jpeg
+image: /assets/img/protein-multiverse/thanos.jpg
 tag:
   - generative selection
   - updates
@@ -12,6 +12,11 @@ tag:
 lang: en
 permalink: /protein-multiverse/
 ---
+
+<figure>
+    <img src="/assets/img/protein-multiverse/thanos.jpg" alt="Comic-style illustration: a scientist facing a glowing green protein, with a gloved hand snapping and other protein structures dissolving">
+    <figcaption>One experimental readout, and half of the protein multiverse is gone</figcaption>
+</figure>
 
 There's an interesting inefficiency in the market: most of the revenue of lab vendors is produced by consumables, labware and reagents for their equipment. Hence, they are incentivised to proliferate compatibility conflicts — each vendor has its own special type of labware, e.g. a 96-well plate. I cannot swap one 96-well plate for another, because that would ruin the current lab equipment's business model. Hence, I have to buy four types of pipette tips, three types of plates, three types of reagents, etc. Or I have to lock into one vendor's ecosystem, and sacrifice the advantages and potential benefits of using other ecosystems' devices that are more optimized for my task at hand. So I decide to sacrifice my free lab space instead, and stash more boxes that I use casually for all the useful devices I have at hand. There's a place for a company that would develop a shared lab standard and find a way to resolve the incentivised compatibility issues — in the end, all the vendors would benefit from having a shared standard, because they would obtain more users as a result and increase their shared market size. None of them would do it willingly (because that's shooting themselves in the foot), but if an outsider does it for them, it may turn into a profitable business, which would raise all the boats and significantly speed up progress in biology (and its automation).
 
